@@ -2,6 +2,7 @@
   "extends": "./node_modules/richie-education/tsconfig.json",
   "include": ["./**/*", "./node_modules/richie-education/js/types/**/*.d.ts"],
   "compilerOptions": {
+    "types": ["node"],
     "baseUrl": "./node_modules/richie-education/js",
     "paths": {
       "intl-pluralrules": ["types/libs/intl-pluralrules"],
