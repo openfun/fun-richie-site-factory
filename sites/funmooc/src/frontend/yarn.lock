@@ -10722,10 +10722,10 @@ reusify@^1.0.4:
   resolved "https://registry.yarnpkg.com/reusify/-/reusify-1.0.4.tgz#90da382b1e126efc02146e90845a88db12925d76"
   integrity sha512-U9nH88a3fc/ekCF1l0/UP1IosiuIjyTh7hBvXVMHYgVcfGvt897Xguj2UOLDeI5BG2m7/uwyaLVT6fbtCwTyzw==
 
-richie-education@3.6.1-dev32:
-  version "3.6.1-dev32"
-  resolved "https://registry.yarnpkg.com/richie-education/-/richie-education-3.6.1-dev32.tgz#c717ac979c26085af70dc61e49b4ab0de35ce209"
-  integrity sha512-/Lh7nWlfsaGVo5zcoGVcQ1Bb3c81eDeZDC58GUdW+XuuJvL5FgvzvRvQwV+/gByaHGSKB6W0q+VQAnRgQlCgzA==
+richie-education@3.6.1-dev34:
+  version "3.6.1-dev34"
+  resolved "https://registry.yarnpkg.com/richie-education/-/richie-education-3.6.1-dev34.tgz#bc66d038c61c8114d1ea5a2171bd75f476652a3e"
+  integrity sha512-dPKRJ0UJIcsp/h/zbYYrKe/3593Irmech4RsSCyupJJyKp+4kWoym3vX1r7O2ce3muZTWTe0f7x/KPwpX6LoDg==
   dependencies:
     "@babel/core" "8.0.7"
     "@babel/plugin-transform-modules-commonjs" "8.0.1"
