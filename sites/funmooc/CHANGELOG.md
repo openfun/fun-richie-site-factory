@@ -8,6 +8,12 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.53.0] - 2026-12-10
+
+### Changed
+
+- Upgrade richie to 3.7.0
+
 ## [1.52.0] - 2026-08-18
 
 ### Changed
@@ -902,7 +908,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 - Static and media files are stored in AWS S3 buckets and distributed _via_
   Amazon CloudFront
 
-[unreleased]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.52.0...HEAD
+[unreleased]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.53.0...HEAD
+[1.53.0]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.52.0...funmooc-1.53.0
 [1.52.0]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.51.0...funmooc-1.52.0
 [1.51.0]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.50.0...funmooc-1.51.0
 [1.50.0]: https://github.com/openfun/fun-richie-site-factory/compare/funmooc-1.49.0...funmooc-1.50.0
