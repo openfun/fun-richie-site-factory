@@ -141,7 +141,7 @@ services:
     image: jwilder/dockerize
 
   node:
-    image: node:22.18
+    image: node:22.23.4
     working_dir: /app/src/frontend
     user: ${DOCKER_USER:-1000}
     volumes:
